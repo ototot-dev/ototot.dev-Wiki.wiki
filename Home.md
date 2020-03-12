@@ -1,1 +1,1 @@
-Welcome to the ototot.dev-Wiki wiki!
+Welcome to the ototot.dev Wiki!
