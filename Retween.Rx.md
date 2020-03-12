@@ -1,5 +1,3 @@
-# Retween.Rx Wiki
-
  Welcome~ 
  
  Retween.Rx is a tween system dedicated to the Unity engine. Based on the Unity Animation system and the UniRx library, you can control your Tween quickly and easily with minimal code writing. More details can be found in the document below.
